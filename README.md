@@ -17,3 +17,18 @@ Screenshot delay simulation
 
 Saya hitung berapa kali saya jalankan publishernya (yakni 11 kali), karena ada 5 x 11 messages,
 masuk akal mengapa grafik puncak pada rabbitmq menunjukkan sekitar 55 message dalam queue.
+
+Screenshot console saat simulasi 3 subscriber
+![](ss-console-multiple.png)
+
+Screenshot rabbitmq saat simulasi 3 subscriber
+![](./ss-rabbitmq-multiple.png)
+
+Analisis console saya dapatkan semua message yang telah
+dikirim oleh publisher (yakni 25 total dari x5 run). Tersebar rata
+pada semua subscriber dengan urutan yang sesuai pertama kali nyala.
+(i.e. subs1 dapet A, subs2 dapet B, subs3 dapet C, lalu ulang lagi
+subs 1 dapet D).
+
+Dari GUI terlihat lebih intuitif dimana beban time.sleep mengurangi
+waktu message menunggu pada queue (garis ungu yang lebih tidak landai). 
