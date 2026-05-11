@@ -11,3 +11,9 @@ Bagian `guest:guest` merujuk pada bagian "amqp_authority" pada uri scheme, diman
 "localhost:5672" merujuk "localhost" pertama berarti address host untuk melakukan koneksi TCP amqp tersebut, sedangkan "5672" adalah port dari host tersebut.
 
 [rabbitmq specifications on amqp uri schemes](https://www.amqp.org/)
+
+Screenshot delay simulation
+![ss-delay](delay.png)
+
+Saya hitung berapa kali saya jalankan publishernya (yakni 11 kali), karena ada 5 x 11 messages,
+masuk akal mengapa grafik puncak pada rabbitmq menunjukkan sekitar 55 message dalam queue.
